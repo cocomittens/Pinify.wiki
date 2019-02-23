@@ -66,8 +66,7 @@ index `:board_id, unique: true`
 
 `follower_id` references `users`  
 `followed_id` references `users`  
-index `follower_id, unique: true`  
-index `followed_id, unique: true`  
+index `[:follower_id, :followed_id], unique: true`   
 
 `Likes:`  
 
