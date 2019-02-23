@@ -2,3 +2,5 @@ Hi, this is the Wiki for my Pinterest fullstack project, [Pinify](http://google.
   
 * [Schema](https://github.com/ioqren/PinterestFullstack/wiki/Schema)  
 * [State Shape](https://github.com/ioqren/PinterestFullstack/wiki/State-Shape)  
+* [Frontend Routes](https://github.com/ioqren/PinterestFullstack/wiki/Frontend-Routes)  
+* [Backend Routes](https://github.com/ioqren/PinterestFullstack/wiki/Backend-Routes)
