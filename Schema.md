@@ -1,3 +1,4 @@
+# DB Schema
 ## `users`
 
 | **name**          |**data type**| **details**               |
