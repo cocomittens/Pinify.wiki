@@ -4,3 +4,4 @@ Hi, this is the Wiki for my Pinterest fullstack project, [Pinify](http://google.
 * [State Shape](https://github.com/ioqren/PinterestFullstack/wiki/State-Shape)  
 * [Frontend Routes](https://github.com/ioqren/PinterestFullstack/wiki/Frontend-Routes)  
 * [Backend Routes](https://github.com/ioqren/PinterestFullstack/wiki/Backend-Routes)
+* [MVPs](https://github.com/ioqren/PinterestFullstack/wiki/MVPs)
