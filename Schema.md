@@ -1,4 +1,4 @@
-`Users:`
+## `Users:`
 
 | **name**        |**data type**| **details**               |
 |-----------------|-------------|---------------------------|
@@ -13,7 +13,7 @@
 * index `username, unique: true`  
 * index `session_token, unique: true`
 
-`Boards:`  
+## `Boards:`  
 
 | **name**        |**data type**| **details**                    |
 |-----------------|-------------|--------------------------------|
@@ -26,7 +26,7 @@
 * `author_id` references `users`  
 * index `author_id`
 
-`Pins:`  
+## `Pins:`  
 
 | **name**        |**data type**| **details**           |
 |-----------------|-------------|-----------------------|
@@ -39,7 +39,7 @@
 * `author_id` references `users`  
 * index `author_id`
 
-`PinnedBoards:`  
+## `PinnedBoards:`  
 
 | **name**   |**data type**| **details**                    |
 |------------|-------------|--------------------------------|
@@ -54,7 +54,7 @@
 * index `[:pin_id, :board_id], unique: true`  
 * index `:board_id, unique: true`
 
-`Follows:`  
+## `Follows:`  
 
 | **name**    |**data type**| **details**               |
 |-------------|-------------|---------------------------|
@@ -68,7 +68,7 @@
 * `followed_id` references `users`  
 * index `[:follower_id, :followed_id], unique: true`   
 
-`Likes:`  
+## `Likes:`  
 
 | **name**        |**data type**| **details**                    |
 |-----------------|-------------|--------------------------------|
@@ -77,8 +77,6 @@
 | pin_id          | integer     | not_null, indexed, foreign key |
 | created_at      | datetime    | not_null                       |
 | updated_at      | datetime    | not_null                       |
-
-
 
 * `user_id` references `users`  
 * `pin_id` references `pins`  
