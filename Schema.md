@@ -10,8 +10,8 @@
 | created_at      | datetime    | not_null                  |
 | updated_at      | datetime    | not_null                  |
 
-index `username, unique: true`  
-index `session_token, unique: true`
+* index `username, unique: true`  
+* index `session_token, unique: true`
 
 `Boards:`  
 
@@ -23,8 +23,8 @@ index `session_token, unique: true`
 | created_at      | datetime    | not_null                       |
 | updated_at      | datetime    | not_null                       |
 
-`author_id` references `users`  
-index `author_id`
+* `author_id` references `users`  
+* index `author_id`
 
 `Pins:`  
 
@@ -36,8 +36,8 @@ index `author_id`
 | created_at      | datetime    | not_null              |
 | updated_at      | datetime    | not_null              |
 
-`author_id` references `users`  
-index `author_id`
+* `author_id` references `users`  
+* index `author_id`
 
 `PinnedBoards:`  
 
@@ -49,10 +49,10 @@ index `author_id`
 | created_at | datetime    | not_null                       |
 | updated_at | datetime    | not_null                       |
 
-`board_id` references `boards`  
-`pin_id` references `pins`  
-index `[:pin_id, :board_id], unique: true`  
-index `:board_id, unique: true`
+* `board_id` references `boards`  
+* `pin_id` references `pins`  
+* index `[:pin_id, :board_id], unique: true`  
+* index `:board_id, unique: true`
 
 `Follows:`  
 
@@ -64,9 +64,9 @@ index `:board_id, unique: true`
 | created_at  | datetime    | not_null                  |
 | updated_at  | datetime    | not_null                  |
 
-`follower_id` references `users`  
-`followed_id` references `users`  
-index `[:follower_id, :followed_id], unique: true`   
+* `follower_id` references `users`  
+* `followed_id` references `users`  
+* index `[:follower_id, :followed_id], unique: true`   
 
 `Likes:`  
 
@@ -80,7 +80,7 @@ index `[:follower_id, :followed_id], unique: true`
 
 
 
- `user_id` references `users`  
- `pin_id` references `pins`  
- index `[:pin_id, :user_id], unique: true`  
- index `:user_id, unique: true`
+* `user_id` references `users`  
+* `pin_id` references `pins`  
+* index `[:pin_id, :user_id], unique: true`  
+* index `:user_id, unique: true`
