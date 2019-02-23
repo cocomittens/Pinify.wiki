@@ -5,37 +5,34 @@
       1: {  
         id: 1,  
         linkUrl: 'http://babyanimals.com/cute_pupper',  
-        author_id: 17  
+        authorId: 17  
       },  
       2: {  
         id: 2,  
         linkUrl: 'http://babyanimals.com/cute_kitten',  
-        author_id: 23  
+        authorId: 23  
       },  
       3: {  
         id: 3,  
         linkUrl: 'http://babyanimals.com/cute_kitten_and_bunny',  
-        author_id: 5  
+        authorId: 5  
       }  
     },  
     boards: {  
       1: {  
         id: 1,  
         title: 'Kittens',  
-        authorId: 23,  
-        pinIds: [2, 3]
+        authorId: 23  
       },  
       2: {  
         id: 2,  
         title: 'Bunnies',  
-        authorId: 5,  
-        pinIds: [3]
+        authorId: 5  
       },  
       3: {  
         id: 3,  
         linkId: 'Puppers',  
-        authorId: 17,  
-        pinIds: [1]
+        authorId: 17  
       }  
     },  
     pinnedBoards: {  
