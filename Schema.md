@@ -51,8 +51,8 @@ index `author_id`
 
 `board_id` references `boards`  
 `pin_id` references `pins`  
-index `board_id`  
-index `pin_id`
+index `[:pin_id, :board_id], unique: true`  
+index `:board_id, unique: true`
 
 `Follows:`  
 
@@ -67,16 +67,19 @@ index `pin_id`
 `follower_id` references `users`  
 `followed_id` references `users`  
 index `follower_id, unique: true`  
-index `followed_id, unique: true`
+index `followed_id, unique: true`  
 
 `Likes:`  
-| **name**    |**data type**| **details**                     |
-|-------------|-------------|---------------------------------|
-| id          | integer     | not_null, primary key           |
-| user_id     | integer     | not_null, indexed, foreign key  |
-| pin_id      | integer     | not_null, indexed, foreign key  |
-| created_at  | datetime    | not_null                        |
-| updated_at  | datetime    | not_null                        |
+
+| **name**        |**data type**| **details**                    |
+|-----------------|-------------|--------------------------------|
+| id              | integer     | not_null, primary key          |
+| user_id         | integer     | not_null, indexed, foreign key |
+| pin_id          | integer     | not_null, indexed, foreign key |
+| created_at      | datetime    | not_null                       |
+| updated_at      | datetime    | not_null                       |
+
+
 
  `user_id` references `users`  
  `pin_id` references `pins`  
