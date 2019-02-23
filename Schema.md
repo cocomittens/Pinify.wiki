@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 
 | **name**          |**data type**| **details**               |
 |-------------------|-------------|---------------------------|
@@ -13,7 +13,7 @@
 * index `username, unique: true`  
 * index `session_token, unique: true`
 
-## `Boards`  
+## `boards`  
 
 | **name**        |**data type**| **details**                    |
 |-----------------|-------------|--------------------------------|
@@ -26,7 +26,7 @@
 * `author_id` references `users`  
 * index `author_id`
 
-## `Pins`  
+## `pins`  
 
 | **name**        |**data type**| **details**           |
 |-----------------|-------------|-----------------------|
@@ -39,7 +39,7 @@
 * `author_id` references `users`  
 * index `author_id`
 
-## `PinnedBoards`  
+## `pinned_boards`  
 
 | **name**     |**data type**| **details**                    |
 |--------------|-------------|--------------------------------|
@@ -54,7 +54,7 @@
 * index `[:pin_id, :board_id], unique: true`  
 * index `:board_id, unique: true`
 
-## `Follows`  
+## `follows`  
 
 | **name**      |**data type**| **details**               |
 |---------------|-------------|---------------------------|
@@ -68,7 +68,7 @@
 * `followed_id` references `users`  
 * index `[:follower_id, :followed_id], unique: true`   
 
-## `Likes`  
+## `likes`  
 
 | **name**        |**data type**| **details**                    |
 |-----------------|-------------|--------------------------------|
