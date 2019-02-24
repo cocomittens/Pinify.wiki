@@ -91,11 +91,13 @@
    loading: true/false  
  },  
  errors: {  
-   login: ["Invalid credentials"]  
+   login: ["Invalid credentials"],
+   signup: ["Password must be at least 6 characters"],
+   pinForm: ["Link cannot be blank", "Invalid image", "Title cannot be blank"],
+   boardForm: ["Board name must be at least 3 characters"]
  },  
  session: {
    currentUserId: 23  
  }
-
 }
 ```
