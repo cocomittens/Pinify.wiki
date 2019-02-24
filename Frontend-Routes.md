@@ -23,5 +23,5 @@ Component structure:
   * pin show page
 * `/pin/new` 
   * create pin page
-* `/users/:username/board/new` 
+* `/board/new` 
   * create board page
