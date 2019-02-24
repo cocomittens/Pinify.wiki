@@ -22,8 +22,6 @@ Component structure:
 * `/pin/:pinId` 
   * pin show page
 * `/pin/new` 
-  * create pin page on homepage
-* `/users/:username/pin/new` 
-  * create pin page on own profile
+  * create pin page
 * `/users/:username/board/new` 
-  * create board page on own profile
+  * create board page
