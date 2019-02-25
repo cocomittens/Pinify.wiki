@@ -14,7 +14,7 @@
 * `DELETE /api/session` - log out
 
 ### `pins`
-* `GET /api/pins` - returns relevant pins
+* `GET /api/boards/:id/pins` - returns relevant pins
 * `GET /api/pins/:id` - returns pin
 * `POST /api/pins` - create pin
 * `PATCH /api/pins/:id` - update pin
