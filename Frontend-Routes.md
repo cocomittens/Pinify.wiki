@@ -3,25 +3,25 @@ Component structure:
 * **`Root`**
   * `App`
     * `NavBar`
-    * [Main Component]
+    * `[Main Component]`
     * `Footer`
 
-[Main Component] =>  
+`[Main Component]` =>  
 * `/`
-  * Splash
+  * `Splash`
 * `/login` 
-  * log in page
+  * `LoginForm`
 * `/signup` 
-  * sign up page
+  * `SignupForm`
 * `/following` 
-  * feed of followed users
+  * `ShowFollowing`
 * `/users/:username` 
-  * user show page
+  * `UserProfile`
 * `/users/:username/:boardName` 
-  * board show page
+  * `ShowBoard`
 * `/pin/:pinId` 
-  * pin show page
+  * `ShowPin`
 * `/pin/new` 
-  * create pin page
+  * `CreatePin`
 * `/board/new` 
-  * create board page
+  * `CreateBoard`
