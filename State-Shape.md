@@ -5,17 +5,20 @@
     pins: {  
       1: {  
         id: 1,  
-        linkUrl: 'http://babyanimals.com/cute_pupper',  
+        linkUrl: 'http://babyanimals.com/cute_pupper', 
+        imgUrl: 'http://imgur.com/4igfi3t',
         authorId: 17  
       },  
       2: {  
         id: 2,  
         linkUrl: 'http://babyanimals.com/cute_kitten',  
+        imgUrl: 'http://imgur.com/543tgfd4',
         authorId: 23  
       },  
       3: {  
         id: 3,  
         linkUrl: 'http://babyanimals.com/cute_kitten_and_bunny',  
+        imgUrl: 'http://imgur.com/7unifd4',
         authorId: 5  
       }  
     },  
