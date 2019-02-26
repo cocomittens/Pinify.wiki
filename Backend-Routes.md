@@ -8,6 +8,7 @@
 ### `users`
 * `GET /api/users` - profile page
 * `POST /api/users` - sign up
+* `PATCH /api/users/:user_id` - edit profile
 
 ### `session`
 * `POST /api/session` - log in
