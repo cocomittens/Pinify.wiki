@@ -67,19 +67,7 @@
         username: 'Serena van der Woodsen',  
         authoredPinIds: [1], 
         authoredBoardIds: [3],
-      },  
-      23: {  
-        id: 23,  
-        username: 'Dan Humphrey',  
-        authoredPinIds: [2], 
-        authoredBoardIds: [1],
-      },  
-      5: {  
-        id: 5,  
-        username: 'Blair Waldorf',  
-        authoredPinIds: [3], 
-        authoredBoardIds: [2],
-      }  
+      }
      },  
      follows: 
         1: {
