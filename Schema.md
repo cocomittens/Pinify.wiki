@@ -3,13 +3,13 @@
 
 | **name**          |**data type**| **details**               |
 |-------------------|-------------|---------------------------|
-| `id`              | integer     | not_null, primary key     |
-| `username`        | string      | not_null, indexed, unique |
-| `email`           | string      | not_null, indexed, unique |
-| `password_digest` | string      | not_null                  |
-| `session_token`   | string      | not_null                  |
-| `created_at`      | datetime    | not_null                  |
-| `updated_at`      | datetime    | not_null                  |
+| `id`              | integer     | not null, primary key     |
+| `username`        | string      | not null, indexed, unique |
+| `email`           | string      | not null, indexed, unique |
+| `password_digest` | string      | not null                  |
+| `session_token`   | string      | not null                  |
+| `created_at`      | datetime    | not null                  |
+| `updated_at`      | datetime    | not null                  |
 
 * index `username, unique: true`  
 * index `session_token, unique: true`
@@ -18,11 +18,11 @@
 
 | **name**        |**data type**| **details**                    |
 |-----------------|-------------|--------------------------------|
-| `id`            | integer     | not_null, primary key          |
-| `title`         | string      | not_null                       |
-| `author_id`     | integer     | not_null, indexed, foreign key |
-| `created_at`    | datetime    | not_null                       |
-| `updated_at`    | datetime    | not_null                       |
+| `id`            | integer     | not null, primary key          |
+| `title`         | string      | not null                       |
+| `author_id`     | integer     | not null, indexed, foreign key |
+| `created_at`    | datetime    | not null                       |
+| `updated_at`    | datetime    | not null                       |
 
 * `author_id` references `users`  
 * index `author_id`
@@ -31,11 +31,11 @@
 
 | **name**        |**data type**| **details**           |
 |-----------------|-------------|-----------------------|
-| `id`            | integer     | not_null, primary key |
-| `link_url`      | string      | not_null              |
-| `author_id`     | integer     | not_null, foreign key |
-| `created_at`    | datetime    | not_null              |
-| `updated_at`    | datetime    | not_null              |
+| `id`            | integer     | not null, primary key |
+| `link_url`      | string      | not null              |
+| `author_id`     | integer     | not null, foreign key |
+| `created_at`    | datetime    | not null              |
+| `updated_at`    | datetime    | not null              |
 
 * `author_id` references `users`  
 * index `author_id`
@@ -44,11 +44,11 @@
 
 | **name**     |**data type**| **details**                    |
 |--------------|-------------|--------------------------------|
-| `id`         | integer     | not_null, primary key          |
-| `board_id`   | integer     | not_null, indexed, foreign key |
-| `pin_id`     | integer     | not_null, indexed, foreign key |
-| `created_at` | datetime    | not_null                       |
-| `updated_at` | datetime    | not_null                       |
+| `id`         | integer     | not null, primary key          |
+| `board_id`   | integer     | not null, indexed, foreign key |
+| `pin_id`     | integer     | not null, indexed, foreign key |
+| `created_at` | datetime    | not null                       |
+| `updated_at` | datetime    | not null                       |
 
 * `board_id` references `boards`  
 * `pin_id` references `pins`  
@@ -59,11 +59,11 @@
 
 | **name**      |**data type**| **details**               |
 |---------------|-------------|---------------------------|
-| `id`          | integer     | not_null, primary key     |
-| `follower_id` | integer     | not_null                  |
-| `followed_id` | integer     | not_null                  |
-| `created_at`  | datetime    | not_null                  |
-| `updated_at`  | datetime    | not_null                  |
+| `id`          | integer     | not null, primary key     |
+| `follower_id` | integer     | not null, foreign key     |
+| `followed_id` | integer     | not null, foreign key     |
+| `created_at`  | datetime    | not null                  |
+| `updated_at`  | datetime    | not null                  |
 
 * `follower_id` references `users`  
 * `followed_id` references `users`  
@@ -73,11 +73,11 @@
 
 | **name**        |**data type**| **details**                    |
 |-----------------|-------------|--------------------------------|
-| `id`            | integer     | not_null, primary key          |
-| `user_id`       | integer     | not_null, indexed, foreign key |
-| `pin_id`        | integer     | not_null, indexed, foreign key |
-| `created_at`    | datetime    | not_null                       |
-| `updated_at`    | datetime    | not_null                       |
+| `id`            | integer     | not null, primary key          |
+| `user_id`       | integer     | not null, indexed, foreign key |
+| `pin_id`        | integer     | not null, indexed, foreign key |
+| `created_at`    | datetime    | not null                       |
+| `updated_at`    | datetime    | not null                       |
 
 * `user_id` references `users`  
 * `pin_id` references `pins`  
