@@ -13,6 +13,7 @@ Pinify, a Pinterest clone, is an application that allows users to publicly share
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 4. Boards and Pins (3/4/19) - 2 days
+* CRUD - boards and pins
 * Users can create boards that they can save pins to
 * Users can create pins that contain an image, link and optional description
 * Pins must belong to at least one board, but any user can save a pin to any of their boards 
