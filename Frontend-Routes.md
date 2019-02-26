@@ -1,14 +1,14 @@
 # Frontend Routes
 Component structure:  
 * **`Root`**
-  * App
-    * NavBar
+  * `App`
+    * `NavBar`
     * [Main Component]
-    * Footer
+    * `Footer`
 
 [Main Component] =>  
 * `/`
-  * home page with discover feed
+  * Splash
 * `/login` 
   * log in page
 * `/signup` 
