@@ -15,9 +15,9 @@ Component structure:
   * `SignupForm`
 * `/following` 
   * `ShowFollowing`
-* `/users/:username` 
+* `/:username` 
   * `UserProfile`
-* `/users/:username/:boardName` 
+* `/:username/:boardName` 
   * `ShowBoard`
 * `/pin/:pinId` 
   * `ShowPin`
