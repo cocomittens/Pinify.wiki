@@ -32,8 +32,9 @@
 | **name**        |**data type**| **details**           |
 |-----------------|-------------|-----------------------|
 | `id`            | integer     | not null, primary key |
-| `link_url`      | string      | not null              |
-| `author_id`     | integer     | not null, foreign key |
+| `author_id`     | string      | not null, foreign key |
+| `title`         | string      |                       |
+| `link_url`      | integer     |                       |
 | `created_at`    | datetime    | not null              |
 | `updated_at`    | datetime    | not null              |
 
