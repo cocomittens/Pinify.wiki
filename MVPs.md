@@ -19,7 +19,6 @@ Pinify, a Pinterest clone, is an application that allows users to publicly share
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-* Adequate and appropriate seeds to demonstrate the feature
 ### 5. Follows (3/5/19) - 1 day
 * Users can follow and unfollow other users
 * Users can view a feed of pins from the users they follow
