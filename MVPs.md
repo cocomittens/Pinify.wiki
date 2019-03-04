@@ -5,13 +5,7 @@ Pinify, a Pinterest clone, is an application that allows users to publicly share
 * Users can create account, login and log out.
 * Demo login available for users
 * Users can't access site content without logging in
-### 3. Profile (3/4/19) - 2 days
-* Users have a public profile of their own boards and pins
-* Users can create a board or pin on their own profile
-* Profile contains profile picture, bio and follow button
-* Adequate styling
-* Smooth, bug-free navigation
-### 4. Boards and Pins (3/2/19) - 2 days
+### 3. Boards and Pins (3/2/19) - 2 days
 * CRUD - boards and pins
 * Users can create boards that they can save pins to
 * Users can create pins that contain an image, link and optional description
@@ -19,6 +13,12 @@ Pinify, a Pinterest clone, is an application that allows users to publicly share
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+### 4. Profile (3/4/19) - 2 days
+* Users have a public profile of their own boards and pins
+* Users can create a board or pin on their own profile
+* Profile contains profile picture, bio and follow button
+* Adequate styling
+* Smooth, bug-free navigation
 ### 5. Follows (3/5/19) - 1 day
 * Users can follow and unfollow other users
 * Users can view a feed of pins from the users they follow
